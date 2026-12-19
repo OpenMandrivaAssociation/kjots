@@ -4,7 +4,7 @@ Release:        1
 Summary:        Note Taker for Plasma 5
 Group:          Office
 License:        GPLv2 and LGPLv2+
-Url:            https://www.kde.org/applications/utilities/kjots/
+Url:            https://userbase.kde.org/KJots
 Source0:        https://download.kde.org/stable/kjots/%{version}/%{name}-%{version}.tar.xz
 
 BuildRequires:  pkgconfig(Qt5Core)
